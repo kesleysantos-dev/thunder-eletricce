@@ -108,16 +108,17 @@ function Marquee() {
     "Ecoviva HE-15",
     "Veloster Savage",
     "Veloster Sion",
-    "V8 Ultra S",
     "Bike Panda GT20",
     "Triciclo Lupy",
     "Triciclo Ecoviva XE11",
     "Ecoviva BE-5",
     "Duact Maxus",
     "Veloster Stake",
-    "OEK Tank",
     "Ecoviva BE-300",
     "Ecoviva BE-200",
+    "Ecoviva SUDU A4",
+    "Brisa",
+    "Tank Titan",
   ];
   return (
     <div className="relative overflow-hidden border-y border-border bg-surface/60 py-5">

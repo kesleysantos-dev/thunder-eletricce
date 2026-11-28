@@ -8,6 +8,7 @@ import {
   ChevronRight,
   Cog,
   Disc,
+  Gauge,
   Route,
   ShieldCheck,
   Weight,
@@ -44,6 +45,9 @@ import velosterStake from "@/assets/modelos/Veloster Stake .jpeg";
 import oekTank from "@/assets/modelos/OEK Tank.jpeg";
 import ecovivaBe300 from "@/assets/modelos/Ecoviva BE-300.jpeg";
 import ecovivaBe200 from "@/assets/modelos/Ecoviva BE-200.jpeg";
+import ecovivaSuduA4 from "@/assets/modelos/Ecoviva SUDU A4.jpeg";
+import brisa from "@/assets/modelos/BRISA.jpeg";
+import tankTitan from "@/assets/modelos/TANK TITAN.jpeg";
 import { Reveal } from "./Reveal";
 
 export type Spec = { icon: LucideIcon; label: string; value: string };
@@ -314,6 +318,7 @@ export const MODELS: Model[] = [
   {
     name: "V8 Ultra S",
     image: v8UltraS,
+    hidden: true,
     specs: specsV2({
       power: "1000 W",
       battery: "2 baterias de lítio removíveis",
@@ -411,6 +416,7 @@ export const MODELS: Model[] = [
   {
     name: "OEK Tank",
     image: oekTank,
+    hidden: true,
     specs: specsV2({
       power: "1000 W",
       battery: "Lítio removível",
@@ -439,6 +445,44 @@ export const MODELS: Model[] = [
       power: "1000 W",
       battery: "Lítio removível",
       autonomy: "até 100 km",
+      loadCapacity: "200 kg",
+      security: "Trava e alarme",
+      brake: "Freio a disco",
+    }),
+  },
+  {
+    name: "Ecoviva SUDU A4",
+    image: ecovivaSuduA4,
+    specs: specsV2({
+      power: "1000 W",
+      battery: "Lítio removível",
+      autonomy: "até 70 km",
+      loadCapacity: "180 kg",
+      security: "Trava e alarme",
+      brake: "Freio a disco",
+    }),
+  },
+  {
+    name: "Brisa",
+    image: brisa,
+    specs: specsV2({
+      power: "500 W",
+      battery: "Chumbo com proteção térmica",
+      autonomy: "até 30 km",
+      loadCapacity: "150 kg",
+      security: "Painel digital",
+      securityLabel: "Painel",
+      securityIcon: Gauge,
+      brake: "—",
+    }),
+  },
+  {
+    name: "Tank Titan",
+    image: tankTitan,
+    specs: specsV2({
+      power: "1000 W",
+      battery: "Lítio removível",
+      autonomy: "até 80 km",
       loadCapacity: "200 kg",
       security: "Trava e alarme",
       brake: "Freio a disco",
