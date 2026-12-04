@@ -37,7 +37,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Motos, scooters e patinetes elétricos em Fortaleza: Sudu A5, Tank, Ecoviva BE-300, Veloster Stake e mais. Garantia, assistência técnica e test drive com pronta entrega.",
+          "Motos, scooters e patinetes elétricos em Fortaleza: Sudu A5, Tank Titan, Ecoviva BE-300, Duact Vense e mais. Garantia, assistência técnica e test drive com pronta entrega.",
       },
       { property: "og:title", content: "Thunder Eletric Fortaleza | Motos Elétricas" },
       {
@@ -107,18 +107,16 @@ function Marquee() {
     "JE-8",
     "Ecoviva HE-15",
     "Veloster Savage",
-    "Veloster Sion",
     "Bike Panda GT20",
     "Triciclo Lupy",
     "Triciclo Ecoviva XE11",
     "Ecoviva BE-5",
     "Duact Maxus",
-    "Veloster Stake",
     "Ecoviva BE-300",
     "Ecoviva BE-200",
     "Ecoviva SUDU A4",
-    "Brisa",
     "Tank Titan",
+    "Duact Vense",
   ];
   return (
     <div className="relative overflow-hidden border-y border-border bg-surface/60 py-5">

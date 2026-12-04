@@ -48,6 +48,7 @@ import ecovivaBe200 from "@/assets/modelos/Ecoviva BE-200.jpeg";
 import ecovivaSuduA4 from "@/assets/modelos/Ecoviva SUDU A4.jpeg";
 import brisa from "@/assets/modelos/BRISA.jpeg";
 import tankTitan from "@/assets/modelos/TANK TITAN.jpeg";
+import duactVense from "@/assets/modelos/Duact Vense.jpeg";
 import { Reveal } from "./Reveal";
 
 export type Spec = { icon: LucideIcon; label: string; value: string };
@@ -304,6 +305,7 @@ export const MODELS: Model[] = [
   {
     name: "Veloster Sion",
     image: velosterSion,
+    hidden: true,
     specs: specsV2({
       power: "1000 W",
       battery: "Lítio removível",
@@ -404,6 +406,7 @@ export const MODELS: Model[] = [
   {
     name: "Veloster Stake",
     image: velosterStake,
+    hidden: true,
     specs: specsV2({
       power: "1000 W",
       battery: "Lítio removível",
@@ -465,6 +468,7 @@ export const MODELS: Model[] = [
   {
     name: "Brisa",
     image: brisa,
+    hidden: true,
     specs: specsV2({
       power: "500 W",
       battery: "Chumbo com proteção térmica",
@@ -486,6 +490,18 @@ export const MODELS: Model[] = [
       loadCapacity: "200 kg",
       security: "Trava e alarme",
       brake: "Freio a disco",
+    }),
+  },
+  {
+    name: "Duact Vense",
+    image: duactVense,
+    specs: specsV2({
+      power: "1000 W",
+      battery: "Lítio",
+      autonomy: "até 70 km",
+      loadCapacity: "—",
+      security: "Trava e alarme",
+      brake: "Freios a disco",
     }),
   },
 ];
