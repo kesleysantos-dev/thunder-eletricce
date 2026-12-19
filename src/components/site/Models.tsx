@@ -278,6 +278,7 @@ export const MODELS: Model[] = [
   {
     name: "Veloster Savage",
     image: velosterSavage,
+    hidden: true,
     specs: specsV2({
       power: "1000 W",
       battery: "Lítio removível",
@@ -333,6 +334,7 @@ export const MODELS: Model[] = [
   {
     name: "Bike Panda GT20",
     image: bikePandaGt20,
+    hidden: true,
     specs: specsV2({
       power: "1000 W",
       battery: "Lítio removível",
@@ -432,6 +434,7 @@ export const MODELS: Model[] = [
   {
     name: "Ecoviva BE-300",
     image: ecovivaBe300,
+    hidden: true,
     specs: specsV2({
       power: "1000 W",
       battery: "Lítio removível",
@@ -444,6 +447,7 @@ export const MODELS: Model[] = [
   {
     name: "Ecoviva BE-200",
     image: ecovivaBe200,
+    hidden: true,
     specs: specsV2({
       power: "1000 W",
       battery: "Lítio removível",
@@ -456,6 +460,7 @@ export const MODELS: Model[] = [
   {
     name: "Ecoviva SUDU A4",
     image: ecovivaSuduA4,
+    hidden: true,
     specs: specsV2({
       power: "1000 W",
       battery: "Lítio removível",
@@ -846,8 +851,8 @@ export function Models({ whatsapp }: { whatsapp: string }) {
             Escolha a sua. <span className="text-gradient-brand">Todas 100% elétricas.</span>
           </h2>
           <p className="mt-4 max-w-xl text-muted-foreground">
-            {VISIBLE_MODELS.length} modelos em linha: Sudu A5, Veloster
-            Savage, Ecoviva BE-300, Oggi Big Wheel 8.0 e mais. Todas com garantia e
+            {VISIBLE_MODELS.length} modelos em linha: Sudu A5, Tank
+            Titan, Ecoviva BE-5, Oggi Big Wheel 8.0 e mais. Todas com garantia e
             assistência aqui em Fortaleza.
           </p>
         </Reveal>
